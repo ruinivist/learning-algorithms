@@ -1,0 +1,38 @@
+---
+title: Trees
+date: 18Nov26
+---
+
+**rooting / subtree info**
+
+- [minimum fuel cost to report to the capital](https://leetcode.com/problems/minimum-fuel-cost-to-report-to-the-capital/)
+  - for each edge, how many cars do you need to move everyone in the subtree across it?
+- [time taken to mark all nodes](https://leetcode.com/problems/time-taken-to-mark-all-nodes/)
+  - bfs idea only works if we wanted it for one node
+  - the op to undo is not trivial unlike addition, the usual way to handle undo in max is to keep top two
+
+**diameter / longest paths**
+
+- [minimum height trees](https://leetcode.com/problems/minimum-height-trees/)
+  - try peeling leaves ( layered bfs )
+  - or find the diameter and return the middle two ( or one )
+- [longest path with different adjacent characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/)
+  - really trivial to solve if you know trees
+- [find minimum diameter after merging two trees](https://leetcode.com/problems/find-minimum-diameter-after-merging-two-trees/)
+  - imagine as a flat line diameter with nodes hanging
+  - prove this mathematically with eccentricity
+
+**bottom-up recursion / tree DP**
+
+- [minimize the total price of the trips](https://leetcode.com/problems/minimize-the-total-price-of-the-trips/)
+  - Note that trips have FIXED path, count how often each node is used across the trips, then you have dp using those
+  - don't be temped to alternate
+
+**rerooting**
+
+- [minimum edge reversals so every node is reachable](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/)
+  - when moving the root across an edge, only that edge flips its required direction
+
+**binary lifting**
+
+- [kth ancestor of a tree node](https://leetcode.com/problems/kth-ancestor-of-a-tree-node/)
