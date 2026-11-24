@@ -7,3 +7,23 @@ date: 21Nov26
 
 - [Big bridge](https://atcoder.jp/contests/abc485/tasks/abc485_f)
   - Find for different $k$ where the wts of all decrease by $k$
+- **Subset sum**
+  - there are essentially two variations of it
+    - target is [smallish](https://leetcode.com/problems/partition-equal-subset-sum/description/) = knapsack, or bitset knapsack for a constant factor optim
+    - values are huge but number of them is less = mtm
+  - note that subsequence is same as a subset [1](https://leetcode.com/problems/length-of-the-longest-subsequence-that-sums-to-target/)
+    - what if this was "min" instead? what does max allow me to infer here?
+- [Target sum](https://leetcode.com/problems/target-sum/)
+  - do you need negative handling, at all?
+  - what if negative numbers were allowed? work with abs
+- [coin change i](https://leetcode.com/problems/coin-change/) and [ii](https://leetcode.com/problems/
+  coin-change-ii/), [comb sum iv](https://leetcode.com/problems/combination-sum-iv/) are all similar
+- [ones and zeros](https://leetcode.com/problems/ones-and-zeroes/), jsut extends kp to multiple simultaneous constraints
+- [num ways to earn points](https://leetcode.com/problems/number-of-ways-to-earn-points/) standard bounded kp
+  - try to do in two and then just one dimensional dp
+- [max value of k coins from piles](https://leetcode.com/problems/maximum-value-of-k-coins-from-piles/description/)
+  - group knapsack, a bit harder as a lot of moving parts before you get to knapsack as well
+  - relate 0/1 knapsack as a special case of group
+
+> for all the above, try to relate to the general propblem style
+> here's some, bounded, unbounded, 0/1, feasibility, target, maxim, minim, coutning, loop ordering, multidimensional, group knapsacks
