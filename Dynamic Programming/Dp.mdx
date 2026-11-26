@@ -27,3 +27,17 @@ date: 21Nov26
 
 > for all the above, try to relate to the general propblem style
 > here's some, bounded, unbounded, 0/1, feasibility, target, maxim, minim, coutning, loop ordering, multidimensional, group knapsacks
+
+**LIS dp**
+
+- the [usual lis length](https://leetcode.com/problems/longest-increasing-subsequence/)
+  - try to do it multiple ways => f(i) = start at index i, or end at index i, the tails method; note that you can do O(n^2) byt still try to keep the mem linear
+  - [count these](https://leetcode.com/problems/number-of-longest-increasing-subsequence/)
+    - try for nlogn too
+    - **if a dp transition needs aggregate over all smaller or all larger values => coord compres + fenwick tree**
+  - some nontrivial ways of asking can be [subset](https://leetcode.com/problems/largest-divisible-subset/description/); use par tracking to get the actual seq
+
+- am subseq based probs, [1](https://leetcode.com/problems/longest-arithmetic-subsequence/description/)
+  - you can solve it O(n^2) or exploit range and solve [this](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/description/) for each
+
+- [longest inc subseq ii](https://leetcode.com/problems/longest-increasing-subsequence-ii/), inc but difference is constrained
